@@ -1,6 +1,10 @@
 # Changelog
 These are the list of changes to each version that has been released.
 
+## 5.1
+- [x] Updated Ionicons to v8.1.1
+- [x] Updated Blazicons to v4.1.27
+
 ## 5.0
 - [x] Updated Blazicons to v4.0.21
 
